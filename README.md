@@ -8,3 +8,5 @@ English - Plain Text
 English - PDF | Biolinum | Atkinson | Cursive | Aurical  
 German - Plain Text  
 German - PDF | Biolinum | Atkinson | Cursive | Aurical  
+Sanskrit - Plain Text  
+Sanskrit - PDF | Biolinum | Atkinson | Cursive | Aurical  
